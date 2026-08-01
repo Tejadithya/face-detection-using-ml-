@@ -16,6 +16,8 @@ face-detection-using-ml-/
 ├── face_detection.ipynb   # Jupyter notebook tutorial
 ├── download_models.py     # Download pre-trained model weights
 ├── requirements.txt       # Python dependencies
+├── setup.bat / setup.sh   # One-command setup scripts
+├── sample.jpg             # Sample image for testing
 ├── models/                # Pre-trained Caffe model files
 │   ├── deploy.prototxt
 │   └── res10_300x300_ssd_iter_140000.caffemodel
@@ -24,7 +26,21 @@ face-detection-using-ml-/
 
 ## Setup
 
-### 1. Create a virtual environment (recommended)
+### Quick setup (recommended)
+
+**Windows:**
+```bash
+setup.bat
+```
+
+**macOS/Linux:**
+```bash
+chmod +x setup.sh && ./setup.sh
+```
+
+### Manual setup
+
+#### 1. Create a virtual environment (recommended)
 
 ```bash
 python -m venv venv
